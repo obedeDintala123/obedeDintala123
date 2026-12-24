@@ -1,40 +1,23 @@
-<h1 data-importer="text" align="center">Hi 👋, I'm Obede Dintala</h1>
+# Hi 👋, I'm Obede Dintala
 
-###
+### Junior Software Engineer passionate about building reliable, modern software.
 
-<h3 data-importer="text" align="center">Web Developer passionate about building modern web applications.</h3>
+Building web applications with React, Next.js, NestJS and TypeScript.
 
-###
+## About me
 
-<p data-importer="text" align="center">Building scalable experiences with React, Next.js, NestJS and TypeScript.</p>
+I'm a Junior Software Engineer from Angola 🇦🇴 passionate about solving problems through well-structured, maintainable and user-friendly software.
 
-###
+I enjoy turning ideas into polished digital products while growing my skills in software engineering, architecture and backend development.
 
-<div data-importer="socials" align="center">
-  <a href="https://www.linkedin.com/in/obede-dintala" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/moreira_dintala" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-</div>
+- 💻 Building full-stack applications with React, Next.js, NestJS and TypeScript.
+- 🚀 Deepening my backend knowledge with NestJS, Express and PostgreSQL.
+- 🧩 Focused on clean code, software design and engineering best practices.
+- 🎨 Interested in UI/UX and animations.
+- 🌱 Always learning new technologies and ways to improve.
+- 🤝 Open to collaborating on exciting projects and learning from experienced teams.
 
-###
-
-<p data-importer="text" align="left"></p>
-
-###
-
-<h1 data-importer="text" align="left">About me</h1>
-
-###
-
-<p data-importer="text" align="left">I'm a Web Developer from Angola 🇦🇴 passionate about creating modern, responsive and user-friendly web applications.<br><br>I enjoy turning ideas into polished digital products while continuously improving my knowledge of software architecture and backend development.<br><br>- 💻 Building modern web applications with React, Next.js and TypeScript.<br>- 🚀 Exploring backend development using NestJS, Express and PostgreSQL.<br>- 🎨 Passionate about UI/UX, animations and clean code.<br>- 🌱 Always learning new technologies and best practices.<br>- 🤝 Open to collaborating on exciting projects.</p>
-
-###
-
-<p data-importer="text" align="left"></p>
-<br clear="both">
+<br/>
 
 ###
 
@@ -86,55 +69,7 @@
   <img src="https://skillicons.dev/icons?i=postman" height="40" alt="postman logo"  />
 </div>
 
-###
-
-<p data-importer="text" align="left"></p>
-
-###
-
-<p data-importer="text" align="left"></p>
-<br clear="both">
-
-###
-
-<h1 data-importer="text" align="left">My Portfolio</h1>
-
-###
-
-<p data-importer="text" align="left">Check out some of my projects and work on my personal portfolio 👇</p>
-
-###
-
-<div data-importer="portfolio" align="center">
-  <a href="https://obede-dev.vercel.app/" target="_blank">
-    <img src="./assets/portfolio.png" alt="Portfolio preview" width="100%" />
-  </a>
-</div>
-
-###
-
-<p data-importer="text" align="center">🔗 <a href="https://obede-dev.vercel.app/" target="_blank">obede-dev.vercel.app</a></p>
-
-###
-
-<br clear="both">
-<h1 data-importer="text" align="left">Current Focus</h1>
-
-###
-
-<p data-importer="text" align="left">- Building modern SaaS applications.<br>- Improving UI/UX and animations with GSAP.<br>- Learning scalable backend architecture using NestJS.<br>-  Exploring Docker and CI/CD workflows.</p>
-
-###
-
-###
-
-###
-
-<h1 data-importer="text" align="left">Goals for 2026</h1>
-
-###
-
-<p data-importer="text" align="left">- Build production-ready SaaS applications.<br>- Contribute to Open Source.<br>- Publish my first npm package.<br>- Improve backend architecture skills.<br>- Master Docker and DevOps fundamentals.</p>
+<br />
 
 ###
 
